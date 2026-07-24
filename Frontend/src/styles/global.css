@@ -1,0 +1,132 @@
+:root{
+
+    font-family:
+        Inter,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    /* ========= FUNDOS ========= */
+
+    --background:#030817;
+
+    --background-secondary:#071126;
+
+    --surface:#091426;
+
+    --surface-light:#0D1B33;
+
+    --surface-hover:#122446;
+
+    /* ========= BORDAS ========= */
+
+    --border:#16386A;
+
+    --border-light:#2563EB;
+
+    --border-soft:rgba(59,130,246,.18);
+
+    /* ========= AZUIS ========= */
+
+    --primary:#3B82F6;
+
+    --primary-light:#60A5FA;
+
+    --primary-dark:#1D4ED8;
+
+    /* ========= GLOW ========= */
+
+    --glow-soft:rgba(59,130,246,.08);
+
+    --glow:rgba(59,130,246,.18);
+
+    --glow-strong:rgba(59,130,246,.32);
+
+    /* ========= TEXTO ========= */
+
+    --text:#F8FAFC;
+
+    --text-secondary:#CBD5E1;
+
+    --text-muted:#64748B;
+
+    /* ========= STATUS ========= */
+
+    --success:#22C55E;
+
+    --danger:#EF4444;
+
+    --warning:#F59E0B;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+
+    width:100%;
+
+    min-height:100vh;
+
+}
+
+body{
+
+    color:var(--text);
+
+    background:
+
+    /* Glow da direita */
+    radial-gradient(
+        800px 900px at 115% 50%,
+        rgba(42,120,255,.22),
+        transparent 58%
+    ),
+
+    linear-gradient(
+        180deg,
+        #070C16 0%,
+        #060B15 45%,
+        #050A13 100%
+    );
+
+    background-attachment:fixed;
+
+    overflow-x:hidden;
+
+}
+
+button,
+input,
+textarea,
+select{
+
+    font:inherit;
+
+}
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    background:none;
+
+}
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}

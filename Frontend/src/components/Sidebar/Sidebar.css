@@ -1,0 +1,355 @@
+.sidebar{
+
+    position:fixed;
+
+    left:0;
+    top:0;
+
+    width:250px;
+    min-height:100vh;
+
+    padding:26px 22px;
+
+    display:flex;
+    flex-direction:column;
+
+    background:
+        linear-gradient(
+            180deg,
+            #070C18 0%,
+            #060B16 100%
+        );
+
+    border-right:1px solid rgba(72,115,255,.12);
+
+    box-shadow:
+        inset -1px 0 rgba(255,255,255,.015),
+        24px 0 50px rgba(0,0,0,.35),
+        10px 0 22px rgba(0,0,0,.28),
+        0 0 70px rgba(25,70,180,.10);
+
+    transition:
+        transform .30s ease,
+        box-shadow .30s ease;
+
+    z-index:1000;
+
+}
+
+/* ======================== */
+
+.sidebar-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    backdrop-filter:blur(2px);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.30s;
+
+    z-index:999;
+
+}
+
+.sidebar-overlay.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/* ======================== */
+
+.sidebar-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    margin-bottom:42px;
+
+}
+
+.logo-icon{
+
+    width:48px;
+    height:48px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:16px;
+
+    color:#4B97FF;
+
+    background:
+        linear-gradient(
+            180deg,
+            #112C68 0%,
+            #0A1E49 45%,
+            #06152F 100%
+        );
+
+    border:1px solid rgba(50,120,255,.55);
+
+    box-shadow:
+        inset 0 1px rgba(255,255,255,.10),
+        0 0 10px rgba(0,102,255,.35),
+        0 0 20px rgba(0,102,255,.15);
+
+    transition:.3s;
+
+}
+
+.logo-text{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.logo-text h1{
+
+    font-size:20px;
+
+    font-weight:800;
+
+    line-height:1;
+
+    letter-spacing:.02em;
+
+    color:#FFFFFF;
+
+}
+
+.logo-text span{
+
+    margin-top:6px;
+
+    color:#3D91FF;
+
+    font-size:10px;
+
+    font-weight:700;
+
+    letter-spacing:.32em;
+
+}
+
+/* ======================== */
+
+.sidebar-close{
+
+    margin-left:auto;
+
+    width:38px;
+
+    height:38px;
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:transparent;
+
+    color:#9DA9C3;
+
+    transition:.25s;
+
+}
+
+.sidebar-close:hover{
+
+    background:#101A31;
+
+    color:#FFFFFF;
+
+}
+
+/* ======================== */
+
+.sidebar-menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    flex:1;
+
+}
+
+.sidebar-menu button{
+
+    height:56px;
+
+    border-radius:16px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    padding:0 18px;
+
+    color:#98A4BE;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    transition:.28s;
+
+}
+
+.sidebar-menu button svg{
+
+    width:19px;
+
+    height:19px;
+
+    color:#7E90B4;
+
+    transition:.28s;
+
+}
+
+.sidebar-menu button:hover{
+
+    background:#101A31;
+
+    color:#FFFFFF;
+
+}
+
+.sidebar-menu button:hover svg{
+
+    color:#6EA8FF;
+
+}
+
+/* ACTIVE */
+
+.sidebar-menu button.active{
+
+    color:#FFFFFF;
+
+    border-radius:16px;
+
+    border:1px solid rgba(53,122,255,.95);
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #1A3E8F 0%,
+            #0E2E76 30%,
+            #0A235E 65%,
+            #071948 100%
+        );
+
+    box-shadow:
+        inset 0 1px rgba(255,255,255,.12),
+        inset 0 -12px 18px rgba(0,0,0,.22),
+        0 0 10px rgba(0,102,255,.45),
+        0 0 22px rgba(0,102,255,.22);
+
+}
+
+.sidebar-menu button.active svg{
+
+    color:#FFFFFF;
+
+}
+
+/* ======================== */
+
+.sidebar-footer{
+
+    margin-top:26px;
+
+    border-radius:20px;
+
+    padding:22px;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #0F182E,
+            #0A1224
+        );
+
+    border:1px solid rgba(62,112,255,.14);
+
+    box-shadow:
+        inset 0 1px rgba(255,255,255,.03);
+
+    color:#9DA9C3;
+
+}
+
+/* ======================================== */
+/* RESPONSIVO */
+/* ======================================== */
+
+@media (max-width:992px){
+
+    .sidebar{
+
+        transform:translateX(-100%);
+
+    }
+
+    .sidebar.sidebar-open{
+
+        transform:translateX(0);
+
+    }
+
+    .sidebar-close{
+
+        display:flex;
+
+    }
+
+}
+
+@media (min-width:993px){
+
+    .sidebar{
+
+        transform:none !important;
+
+    }
+
+    .sidebar-overlay{
+
+        display:none;
+
+    }
+
+}

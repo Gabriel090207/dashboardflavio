@@ -1,0 +1,379 @@
+.header{
+
+    position:fixed;
+
+    top:0;
+    left:250px;
+    right:0;
+
+    height:82px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 28px;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            #070C18 0%,
+            #060B16 100%
+        );
+
+    border-bottom:1px solid rgba(255,255,255,.04);
+
+    box-shadow:
+
+        inset -1px 0 rgba(255,255,255,.015),
+
+        0 0 70px rgba(25,70,180,.10);
+
+    z-index:900;
+
+}
+
+/* ===================================== */
+
+.header-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.header-left h1{
+
+    margin:0 0 3px;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#FFFFFF;
+
+}
+
+.header-left span{
+
+    font-size:14px;
+
+    color:#7D8698;
+
+}
+
+/* ===================================== */
+
+.menu-button{
+
+    width:44px;
+
+    height:44px;
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#070D19;
+
+    border:1px solid rgba(0,102,255,.18);
+
+    color:#C8D1E5;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.menu-button:hover{
+
+    border-color:#2F7FFF;
+
+    color:#FFFFFF;
+
+    box-shadow:
+
+        0 0 18px rgba(0,102,255,.18);
+
+}
+
+/* ===================================== */
+
+.header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+/* ===================================== */
+
+.date-picker{
+
+    height:44px;
+
+    padding:0 18px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#070D19;
+
+    border:1px solid rgba(0,102,255,.22);
+
+    border-radius:12px;
+
+    color:#C8D1E5;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.date-picker:hover{
+
+    border-color:#2F7FFF;
+
+    box-shadow:
+
+        0 0 18px rgba(0,102,255,.16);
+
+}
+
+.date-picker svg{
+
+    color:#7EA6FF;
+
+}
+
+/* ===================================== */
+
+.icon-button{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:transparent;
+
+    color:#C6D0E4;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.icon-button:hover{
+
+    background:#0B1220;
+
+    color:#FFFFFF;
+
+}
+
+/* ===================================== */
+
+.profile-button{
+
+    height:48px;
+
+    padding:0 14px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:transparent;
+
+    border:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.profile-button:hover{
+
+    background:#0A101B;
+
+}
+
+.profile-button img{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.profile-button div{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+.profile-button strong{
+
+    font-size:15px;
+
+    color:#FFFFFF;
+
+    font-weight:600;
+
+}
+
+.profile-button span{
+
+    font-size:13px;
+
+    color:#7D8698;
+
+}
+
+.profile-button svg{
+
+    color:#8D97AA;
+
+}
+
+/* ===================================== */
+/* RESPONSIVO */
+/* ===================================== */
+
+@media (max-width:992px){
+
+    .header{
+
+        left:0;
+
+        padding:0 20px;
+
+    }
+
+    .menu-button{
+
+        display:flex;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .header{
+
+        height:72px;
+
+        padding:0 16px;
+
+    }
+
+    .header-left h1{
+
+        font-size:24px;
+
+    }
+
+    .header-left span{
+
+        display:none;
+
+    }
+
+    .date-picker{
+
+        display:none;
+
+    }
+
+    .profile-button div,
+
+    .profile-button svg{
+
+        display:none;
+
+    }
+
+    .profile-button{
+
+        padding:0;
+
+    }
+
+}
+
+@media (max-width:340px){
+
+    .header{
+
+        padding:0 12px;
+
+    }
+
+    .header-right{
+
+        gap:8px;
+
+    }
+
+    .icon-button{
+
+        width:38px;
+
+        height:38px;
+
+    }
+
+    .profile-button img{
+
+        width:38px;
+
+        height:38px;
+
+    }
+
+}

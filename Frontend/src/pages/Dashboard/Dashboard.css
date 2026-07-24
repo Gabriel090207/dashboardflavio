@@ -1,0 +1,162 @@
+.dashboard{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+.dashboard-cards{
+
+    margin-top:20px;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:18px;
+
+}
+
+.dashboard-main{
+
+    display:grid;
+
+    grid-template-columns:1.45fr .95fr;
+
+    gap:18px;
+
+}
+
+.analytics-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+}
+
+.dashboard-bottom{
+
+    display:grid;
+
+    grid-template-columns:0.95fr 1.45fr;
+
+    gap:18px;
+
+    align-items:stretch;
+
+}
+
+
+/* ======================================= */
+/* RESPONSIVO */
+/* ======================================= */
+
+@media (max-width:992px){
+
+    .dashboard{
+
+        gap:18px;
+
+    }
+
+    .dashboard-cards{
+
+        grid-template-columns:repeat(2,minmax(0,1fr));
+
+        gap:18px;
+
+    }
+
+    .dashboard-main{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+
+    }
+
+    .analytics-grid{
+
+        grid-template-columns:repeat(2,minmax(0,1fr));
+
+        gap:18px;
+
+    }
+
+    .dashboard-bottom{
+
+        grid-template-columns:1fr;
+
+        gap:18px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .dashboard{
+
+        gap:16px;
+
+    }
+
+    .dashboard-cards{
+
+        margin-top:16px;
+
+        grid-template-columns:1fr;
+
+        gap:16px;
+
+    }
+
+    .dashboard-main{
+
+        grid-template-columns:1fr;
+
+        gap:16px;
+
+    }
+
+    .analytics-grid{
+
+        grid-template-columns:1fr;
+
+        gap:16px;
+
+    }
+
+    .dashboard-bottom{
+
+        grid-template-columns:1fr;
+
+        gap:16px;
+
+    }
+
+}
+
+@media (max-width:340px){
+
+    .dashboard{
+
+        gap:14px;
+
+    }
+
+    .dashboard-cards,
+
+    .dashboard-main,
+
+    .analytics-grid,
+
+    .dashboard-bottom{
+
+        gap:14px;
+
+    }
+
+}
